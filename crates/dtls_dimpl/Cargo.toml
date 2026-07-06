@@ -1,0 +1,19 @@
+[package]
+name = "dtls_dimpl"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[[bin]]
+name = "dtls_dimpl"
+path = "src/main.rs"
+
+[dependencies]
+# DTLS types and the DtlsInstance/DtlsProvider traits.
+str0m-proto = { workspace = true, features = ["dtls"] }
+# aws-lc-rs backend (dimpl + aws-lc-rs). PQ hybrid kx lives in the local dimpl.
+str0m-aws-lc-rs = { workspace = true }
+
+# CNG backend (dimpl + Windows CNG) is only available on Windows.
+[target.'cfg(windows)'.dependencies]
+str0m-wincrypto = { workspace = true, features = ["dimpl"] }

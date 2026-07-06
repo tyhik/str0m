@@ -573,8 +573,6 @@ dependencies = [
 [[package]]
 name = "dimpl"
 version = "0.7.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "0a11091ebc139b18d6b5878d8769ca43ad5ea8a7e2f5ed1e1f25e172951ef0ce"
 dependencies = [
  "aes",
  "aes-gcm",
@@ -636,6 +634,15 @@ dependencies = [
  "proc-macro2",
  "quote",
  "syn 2.0.117",
+]
+
+[[package]]
+name = "dtls_dimpl"
+version = "0.1.0"
+dependencies = [
+ "str0m-aws-lc-rs",
+ "str0m-proto",
+ "str0m-wincrypto",
 ]
 
 [[package]]
