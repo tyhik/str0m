@@ -33,9 +33,14 @@ members = [
   "crypto/rust-crypto",
   "crypto/openssl",
   "crypto/apple-crypto",
-  "crypto/wincrypto"
+  "crypto/wincrypto",
+  "crates/dtls_dimpl",
 ]
 exclude = ["crates/fuzz"]
+
+# PQ-DTLS PoC: use the local dimpl working copy (adds X25519MLKEM768 hybrid kx).
+[patch.crates-io]
+dimpl = { path = "../dimpl_tyhik" }
 
 [workspace.dependencies]
 # Internal crates

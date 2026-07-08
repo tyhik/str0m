@@ -9,6 +9,8 @@ mod cipher_suite;
 mod hash;
 mod hmac;
 mod kx_group;
+#[cfg(not(feature = "fips140"))]
+mod mlkem;
 pub(crate) mod sign;
 #[cfg(not(feature = "fips140"))]
 mod x25519;
