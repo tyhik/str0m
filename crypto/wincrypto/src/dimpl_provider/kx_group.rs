@@ -311,6 +311,7 @@ pub(super) static ALL_KX_GROUPS: &[&dyn SupportedKxGroup] = &[
     &super::x25519::KX_GROUP_X25519,
     &KX_GROUP_P256,
     &KX_GROUP_P384,
+    &super::mlkem::KX_GROUP_X25519_ML_KEM_768,
 ];
 #[cfg(feature = "fips140")]
 pub(super) static ALL_KX_GROUPS: &[&dyn SupportedKxGroup] = &[&KX_GROUP_P256, &KX_GROUP_P384];
